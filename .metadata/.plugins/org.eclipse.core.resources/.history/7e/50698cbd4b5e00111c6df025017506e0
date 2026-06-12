@@ -1,0 +1,5 @@
+package com.mountronics.dto;
+
+public class LoginResponse {
+
+}

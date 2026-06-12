@@ -1,0 +1,26 @@
+package com.mountronics.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.mountronics.entity.ContactInquiry;
+import com.mountronics.repository.ContactInquiryRepository;
+
+@Service
+public class ContactInquiryService {
+
+	private final ContactInquiryRepository repository = null;
+	
+	public ContactInquiry saveInquiry(ContactInquiry inquiry) {
+		return repository.save(inquiry);
+	}
+	
+	public List<ContactInquiry> getAllInquiries(){
+		return repository.findAll();
+	}
+	
+	public void deleteInquiry(Long id) {
+		repository.deleteById(id);
+	}
+}

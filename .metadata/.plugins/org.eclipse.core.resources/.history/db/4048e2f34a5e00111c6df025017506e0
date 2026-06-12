@@ -1,0 +1,5 @@
+package com.mountronics.service;
+
+public class CustomUserDetailsService {
+
+}

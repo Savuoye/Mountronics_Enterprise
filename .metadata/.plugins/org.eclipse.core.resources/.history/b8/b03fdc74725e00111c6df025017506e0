@@ -1,0 +1,26 @@
+package com.mountronics.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+
+import com.mountronics.service.ContactInquiryService;
+import com.mountronics.service.ProductService;
+
+import lombok.RequiredArgsConstructor;
+
+@Controller
+@RequiredArgsConstructor
+public class AdminController {
+
+	private final ProductService prductService;
+	private final ContactInquiryService inquiryService;
+	
+	public AdminController(ProductService prductService,
+            ContactInquiryService inquiryService) {
+          this.prductService = prductService;
+         this.inquiryService = inquiryService;
+}
+	public String dashboard(Model model) {
+		model.addAttribute("products", productService.get)
+	}
+}

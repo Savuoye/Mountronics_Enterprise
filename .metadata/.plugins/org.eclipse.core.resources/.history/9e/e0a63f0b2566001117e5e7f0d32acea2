@@ -1,0 +1,20 @@
+package com.mountronics.service;
+
+import org.springframework.stereotype.Service;
+
+import com.mountronics.entity.Contact;
+import com.mountronics.repository.ContactRepository;
+
+@Service
+public class ContactService {
+
+	private final ContactRepository contactRepository;
+
+	public ContactService(ContactRepository contactRepository) {
+		super();
+		this.contactRepository = contactRepository;
+	}
+	public Contact save(Contact contact) {
+		return contactRepository.save(contact);
+	}
+}

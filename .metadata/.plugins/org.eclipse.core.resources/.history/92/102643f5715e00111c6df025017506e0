@@ -1,0 +1,24 @@
+package com.mountronics.controller;
+
+import org.springframework.stereotype.Controller;
+
+import com.mountronics.service.ContactInquiryService;
+import com.mountronics.service.ProductService;
+
+import lombok.RequiredArgsConstructor;
+
+@Controller
+@RequiredArgsConstructor
+public class AdminController {
+
+	private final ProductService service;
+	
+	public AdminController(ProductService service) {
+        this.service = service;
+    }
+	private final ContactInquiryService inquiryService;
+	
+	public AdminController(ContactInquiryService inquiryService) {
+        this.inquiryService = inquiryService;
+    }
+}

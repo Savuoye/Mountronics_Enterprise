@@ -1,0 +1,5 @@
+package com.mountronics.security;
+
+public class SecurityConfig {
+
+}

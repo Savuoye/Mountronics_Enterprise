@@ -1,0 +1,34 @@
+package com.mountronics.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.mountronics.service.ContactService;
+
+import lombok.RequiredArgsConstructor;
+
+@Controller
+public class ContactController {
+
+	private final ContactService contactService;
+	 public ContactController(ContactService contactService) {
+		super();
+		this.contactService = contactService;
+	}
+
+	@GetMapping("/contact")
+	 public String contactPage(Model model) {
+		model.addAttribute("contact", new Contact());
+		 return "contact";
+	 }
+	 
+	 @PostMapping("/contact/save")
+	 public String saveContact(@ModelAttribute Contact contact) {
+		 contactService.save(contact);
+		 return "redirect:/contact?success";
+	 }
+}
+

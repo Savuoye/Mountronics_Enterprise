@@ -1,0 +1,33 @@
+package com.mountronics.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.mountronics.entity.ContactInquiry;
+import com.mountronics.service.ContactInquiryService;
+
+import lombok.RequiredArgsConstructor;
+
+@Controller
+@RequiredArgsConstructor
+public class ContactController {
+
+	private final ContactInquiryService contactInquiryService;
+	
+	 public ContactController(ContactInquiryService contactInquiryService) {
+	        this.contactInquiryService = contactInquiryService;
+	    }
+	 
+	 @GetMapping("/contact")
+	 public String contactPage() {
+		 return "contact";
+	 }
+	 
+	 @PostMapping("/contact")
+	 public String saveInquiry(ContactInquiry inquiry) {
+		 contactInquiryService.saveInquiry(inquiry);
+		 return "redirect:/contact?success";
+	 }
+}
+

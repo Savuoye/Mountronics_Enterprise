@@ -1,0 +1,7 @@
+package com.mountronics.service;
+
+import com.mountronics.repository.ProductRepository;
+
+public class ProductService {
+  private  ProductRepository repository;
+}

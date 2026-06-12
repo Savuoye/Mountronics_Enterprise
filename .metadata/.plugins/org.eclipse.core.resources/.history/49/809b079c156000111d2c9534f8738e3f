@@ -1,0 +1,5 @@
+package com.mountronics.controller;
+
+public class AdminProductController {
+
+}

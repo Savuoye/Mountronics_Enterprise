@@ -1,0 +1,28 @@
+package com.mountronics.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class HomeController {
+
+	@GetMapping("/")
+	public String home() {
+		return "index";
+	}
+	
+	@GetMapping("/about")
+	public String about() {
+		return "about";
+	}
+	
+	@GetMapping("/services")
+	public String services() {
+		return "services";
+	}
+	
+	@GetMapping("/gallery")
+	public String gallery() {
+		return "gallery";
+	}
+}

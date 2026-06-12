@@ -1,0 +1,27 @@
+body{
+	background:#0A3D62;
+	color:white;
+}
+
+.hero-section{
+	height:600px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	background:url('/images/banner.jpg');
+	background-size:cover;
+}
+
+.card{
+	color:black;
+}
+.whatsapp-btn{
+	position:fixed;
+	right:20px;
+	bottom:20px;
+	background:#25D366;
+	color:white;
+	padding:15px;
+	border-radius:50px;
+	text-decoration:none;
+}

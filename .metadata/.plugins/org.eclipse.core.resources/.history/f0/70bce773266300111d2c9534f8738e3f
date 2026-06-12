@@ -1,0 +1,5 @@
+package com.mountronics.repository;
+
+public interface ContactRepository {
+
+}
